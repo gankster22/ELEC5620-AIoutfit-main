@@ -1,0 +1,15 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Jacob Juhyung Lee", email = "jacob.juhyung.lee@gmail.com"},
+]
+dependencies = ["requests>=2.32.5", "flask>=3.1.2", "Flask-SQLAlchemy>=3.1.1", "psycopg2-binary>=2.9.11", "python-dotenv>=1.2.1"]
+requires-python = "==3.12.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
